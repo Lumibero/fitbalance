@@ -1,0 +1,1 @@
+Publica todos los archivos de esta carpeta en un alojamiento estático HTTPS. Abre la URL en Safari > Compartir > Añadir a pantalla de inicio. Abre la app con conexión la primera vez. Los datos se guardan en el navegador; exporta una copia desde Perfil. Importa una copia de la versión anterior si procede. Los alimentos son estimaciones, no una base comercial.
